@@ -1,6 +1,4 @@
-# Roadmap
-
-*Supported Syntax*
+# Supported Syntax  
 `[-|--|/][name|letter][toggle][=|:| ][value]`
 
 **Argument Types**  
@@ -35,7 +33,6 @@ Value: `"string value", 123, true|false`
 `"string value"`  
 `123`  
 `12.3`  
-`1,230`  
 `1,230`  
 `true|false`  
 `command`  
