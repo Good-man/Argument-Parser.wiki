@@ -3,7 +3,6 @@
 
 **Argument Types**  
 Option: `-o, --option`  
-Toggle: `-o-`  
 Combined: `-xyz`  
 Switch: `/s, /S`  
 Value: `"string value", 123, true|false`  
@@ -11,6 +10,7 @@ Value: `"string value", 123, true|false`
 **Toggle Characters**  
 `-`  
 `+`  
+Example: `-o-`  
 
 **Switch (boolean)**  
 `/s	(true)`  
