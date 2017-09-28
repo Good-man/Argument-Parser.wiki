@@ -1,4 +1,3 @@
-# Supported Syntax  
 `[-|--|/][name|letter][toggle][=|:| ][value]`
 
 **Argument Types**  
