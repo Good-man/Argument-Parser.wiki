@@ -1,5 +1,3 @@
-Welcome to the Argument-Parser wiki!
-
 # Roadmap
 
 *Supported Syntax*
@@ -21,9 +19,9 @@ Value: `"string value", 123, true|false`
 `-`  
 `+`  
 
-**Switch (boolean)**
-`/s	(true)`
-`/S	(false?)`
+**Switch (boolean)**  
+`/s	(true)`  
+`/S	(false?)`  
 
 **Option with Value**  
 `-o=value `  
