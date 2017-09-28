@@ -8,11 +8,6 @@ Combined: `-xyz`
 Switch: `/s, /S`  
 Value: `"string value", 123, true|false`  
 
-**Assignment Characters**  
-`Whitespace`  
-`=`  
-`:`  
-
 **Toggle Characters**  
 `-`  
 `+`  
@@ -28,6 +23,12 @@ Value: `"string value", 123, true|false`
 `--option=value`  
 `--option:value`  
 `--option value`  
+
+
+**Assignment Characters**  
+`Whitespace`  
+`=`  
+`:`  
 		
 **Values**  
 `"string value"`  
